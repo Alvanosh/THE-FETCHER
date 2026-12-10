@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07172d">
+  <title>THE FETCHER // Sentinel Network</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div class="gridwash"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Sentinel Network home">
+      <span class="shield"><span>★</span></span>
+      <span><b>SENTINEL</b><small>NETWORK DEFENSE DIVISION</small></span>
+    </a>
+    <div class="top-status"><i></i> SECURE CHANNEL <span>·</span> NODE 07</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> FIELD OPERATIONS // URL INTELLIGENCE</p>
+        <h1>THE <em>FETCHER</em></h1>
+        <p class="lede">A trusted preview gateway for inspecting remote resources. Submit a source URL and review the upstream response through the Sentinel relay.</p>
+        <div class="hero-meta"><span>PROTOCOL: HTTP</span><span>GATEWAY: ONLINE</span><span>ACCESS: ANALYST</span></div>
+      </div>
+      <div class="shield-art" aria-hidden="true">
+        <div class="ring ring-one"></div><div class="ring ring-two"></div>
+        <div class="core-shield"><span>★</span></div>
+        <div class="orbit-label">SENTINEL<br>PROTECTION GRID</div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-head"><div><p class="eyebrow">01 / RESOURCE INSPECTION</p><h2>Preview console</h2></div><span class="live"><i></i> SYSTEM LIVE</span></div>
+      <form id="preview-form" class="console">
+        <label for="target">SOURCE URL</label>
+        <div class="input-row">
+          <span class="prefix">GET</span>
+          <input id="target" name="url" type="url" placeholder="http://preview-source.test:9001/go" required autocomplete="off">
+          <button type="submit"><span>INSPECT SOURCE</span><b>↗</b></button>
+        </div>
+        <p class="helper">Enter a URL to request a preview from the gateway. Results appear in the response panel.</p>
+      </form>
+      <section class="response">
+        <div class="response-head"><div><span class="pulse"></span> UPSTREAM RESPONSE</div><span id="response-state">AWAITING REQUEST</span></div>
+        <pre id="response-output"><span class="muted">No inspection has been submitted.</span>
+Select a source URL above to begin.</pre>
+      </section>
+    </section>
+
+    <section class="lower">
+      <article class="info-card"><span class="card-icon">✦</span><p class="eyebrow">MISSION BRIEF</p><h3>Verify the route.</h3><p>Review the gateway's response and determine whether the returned resource matches the requested destination.</p></article>
+      <article class="info-card"><span class="card-icon">⌁</span><p class="eyebrow">NETWORK STATUS</p><h3>Relay operational.</h3><p>Sentinel preview gateway is accepting inspection requests. Internal service details are restricted.</p></article>
+      <article class="info-card"><span class="card-icon">★</span><p class="eyebrow">FIELD NOTICE</p><h3>Trust, but verify.</h3><p>Follow the evidence in the response. A familiar source does not guarantee a familiar destination.</p></article>
+    </section>
+  </main>
+  <footer><span>© SENTINEL NETWORK DEFENSE DIVISION</span><span>THE FETCHER <b>·</b> CATACLYSM OPERATIONS</span></footer>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
