@@ -172,8 +172,8 @@ def main():
     start_background(partner)
     start_background(admin)
 
-    public_host = os.environ.get("BIND_HOST", "127.0.0.1")
-    public_port = int(os.environ.get("PORT", "5000"))
+    public_host = os.environ.get("BIND_HOST", "0.0.0.0")
+    public_port = int(os.environ.get("PORT", "10000"))
     preview = ThreadingHTTPServer((public_host, public_port), PreviewHandler)
     print(f"THE FETCHER preview listening on {public_host}:{public_port}; partner/admin are loopback-only", flush=True)
     try:
